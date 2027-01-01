@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #070b12;
+  --bg-elev: #0d1420;
+  --bg-panel: #111a28;
+  --line: #223044;
+  --text: #e7eef8;
+  --muted: #8ea0b8;
+  --teal: #5eead4;
+  --teal-dim: #134e4a;
+  --amber: #fbbf24;
+  --rose: #fb7185;
+  --sky: #7dd3fc;
+  --violet: #c4b5fd;
+  --ok: #34d399;
+}
+
+@theme inline {
+  --color-background: var(--bg);
+  --color-foreground: var(--text);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(1200px 500px at 10% -10%, rgba(94, 234, 212, 0.08), transparent 50%),
+    radial-gradient(900px 400px at 100% 0%, rgba(125, 211, 252, 0.06), transparent 45%),
+    var(--bg);
+  color: var(--text);
+  font-family: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+.panel {
+  background: linear-gradient(180deg, rgba(17, 26, 40, 0.96), rgba(13, 20, 32, 0.96));
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.18);
+}
+
+.muted {
+  color: var(--muted);
+}
+
+.kpi-value {
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.03em;
+}
