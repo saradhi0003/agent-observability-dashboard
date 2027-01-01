@@ -63,7 +63,9 @@ Vitest covers parsing, percentiles, filters, path guards, and dashboard componen
 
 ## Demo
 
-Live demo: pending deployment
+Live demo: [https://snappy-laurel-4hqpwxa.tmp.now](https://snappy-laurel-4hqpwxa.tmp.now)
+
+This anonymous Vercel preview is public and uses the committed synthetic traces. A lasting Grok Build publish is proposed as `harborlight-1f3f` and goes live after it is confirmed.
 
 ![Harborlight overview with latency, cost, eval, and session panels](docs/dashboard.png)
 
