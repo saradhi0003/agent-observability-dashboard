@@ -1,5 +1,7 @@
 # Harborlight
 
+[![One-page overview](docs/one-pager.png)](docs/one-pager.png)
+
 Harborlight is a read-only Next.js dashboard that turns OpenTelemetry-style agent traces into session, latency, cost, hand-off, and eval views for a fictional logistics fleet.
 
 [![CI](https://github.com/saradhi0003/agent-observability-dashboard/actions/workflows/ci.yml/badge.svg)](https://github.com/saradhi0003/agent-observability-dashboard/actions/workflows/ci.yml)
